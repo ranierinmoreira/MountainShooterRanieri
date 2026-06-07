@@ -124,6 +124,7 @@ aipo.pid
 *.sage.py
 
 # Ambientes
+venv
 .env
 .venv
 env/
